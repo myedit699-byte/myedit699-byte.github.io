@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.myedit699_byte.twa",
+        "sha256_cert_fingerprints": ["20:71:7F:64:A8:F8:6C:07:0D:E3:D9:9C:34:B4:A6:95:83:CE:B6:60:EE:32:86:8E:36:66:90:3D:2D:E5:29:9E"]
+      }
+    }]
 
